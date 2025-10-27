@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABES Engineering College - Registration Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>ABES Engineering College</h1>
+      <p>Student Registration Portal</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#instructions">Instructions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section id="home" class="home-section">
+    <h2>Welcome to ABES Engineering College</h2>
+    <p>Explore our student registration portal to enroll, update your information, and view recent registrations.</p>
+  </section>
+
+  
+  <section id="instructions" class="instructions">
+    <h2>Instructions</h2>
+    <p>Please fill in all the required fields carefully before submitting the registration form. 
+      All fields marked with * are mandatory.</p>
+  </section>
+
+  
+  <section id="register" class="form-section">
+    <h2>Registration Form</h2>
+
+    <form>
+      
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Full Name *</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email *</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Date of Birth *</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <div class="gender">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+      </fieldset>
+
+      
+      <fieldset>
+        <legend>Academic Details</legend>
+
+        <label>Course *</label>
+        <select required>
+          <option>--Select Course--</option>
+          <option>B.Tech (CSE)</option>
+          <option>B.Tech (AIML)</option>
+          <option>B.Tech (ECE)</option>
+          <option>B.Tech (ME)</option>
+        </select>
+
+        <label>Year *</label>
+        <select required>
+          <option>--Select Year--</option>
+          <option>1st</option>
+          <option>2nd</option>
+          <option>3rd</option>
+          <option>4th</option>
+        </select>
+      </fieldset>
+
+      
+      <fieldset>
+        <legend>Login Details</legend>
+
+        <label>Username *</label>
+        <input type="text" placeholder="Choose a username" required>
+
+        <label>Password *</label>
+        <input type="password" placeholder="Enter a password" required>
+      </fieldset>
+
+      
+      <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset" class="reset">Reset</button>
+      </div>
+    </form>
+  </section>
+
+  
+  <section class="recent">
+    <h2>Recent Registrations</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Student Name</th>
+          <th>Course</th>
+          <th>Year</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Rahul Kumar</td>
+          <td>B.Tech (CSE)</td>
+          <td>2nd</td>
+          <td>rahul@example.com</td>
+        </tr>
+        <tr>
+          <td>Anjali Sharma</td>
+          <td>B.Tech (AIML)</td>
+          <td>1st</td>
+          <td>anjali@example.com</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>Have any questions? Reach us at:</p>
+    <p>Email: <a href="mailto:abes@college.edu">abes@college.edu</a></p>
+    <p>Phone: +91-9876543210</p>
+    <p>Address: ABES Engineering College, Ghaziabad, Uttar Pradesh</p>
+  </section>
+
+  
+  <footer>
+    <p>Contact us at <a href="mailto:abes@college.edu">abes@college.edu</a></p>
+    <p>© 2025 ABES EC, Ghaziabad</p>
+  </footer>
+
+</body>
+</html>
